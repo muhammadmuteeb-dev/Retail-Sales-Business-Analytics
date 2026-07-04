@@ -102,7 +102,8 @@ Retail-Sales-Business-Analytics
 Clone the repository.
 
 ```bash
-git clone https://github.com/MuhammadMuteeb/Retail-Sales-Business-Analytics.git```
+git clone https://github.com/muhammadmuteeb-dev/Retail-Sales-Business-Analytics.git
+```
 
 Move into the project directory.
 
